@@ -31,6 +31,11 @@ include( ecbuild_bundle )
 # Enable MPI
 set( ENABLE_MPI ON CACHE BOOL "Compile with MPI" )
 
+# Find MPI and OpenMP once for all projects; FindMPI/FindOpenMP do not cache their
+# compile checks, so each project's own find_package would otherwise repeat them.
+find_package( MPI REQUIRED COMPONENTS C CXX Fortran )
+find_package( OpenMP COMPONENTS C CXX Fortran )
+
 # Handle user options.
 option(BUILD_RDASBUNDLE "Build RDAS Bundle" ON)
 
