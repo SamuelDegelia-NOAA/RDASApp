@@ -354,6 +354,9 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Workaround for field metadata of the vader GSI surface recipes (fv3-jedi PR1598)
   cp ../sorc/_workaround_/fv3-jedi/FieldsMetadataDefault.h  ../sorc/fv3-jedi/src/fv3jedi/FieldMetadata/.
 
+  # Workaround for the virtual temperature constant in the Control2Analysis variable change (fv3-jedi PR1601)
+  cp ../sorc/_workaround_/fv3-jedi/temperature_variables_mod.f90 ../sorc/fv3-jedi/src/fv3jedi/VariableChange/Utils/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
