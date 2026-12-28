@@ -3,6 +3,11 @@ members from template:
   template:
     date: '{{ atmosphere_background_time_iso }}'
     state variables: {{state_variables}}
+    vader custom cookbook:
+      air_pressure_levels:
+      - AirPressureAtInterface_A
+      air_pressure_thickness:
+      - AirPressureThickness_A
     io:
       filetype: fv3 restart
       regional restart: true

@@ -388,6 +388,14 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
   if [[ $BUILD_WORKAROUND == 'YES' ]]; then
     # Workaround for field metadata of the vader GSI surface recipes (mist PR #67)
     cp $dir_root/sorc/_workaround_/mist/FieldConventions.cc  $dir_root/sorc/mist/src/mist/utils/.
+
+    # Workaround for updating delp from the ps increment after outerloops (i-jedi PR135)
+    cp $dir_root/sorc/_workaround_/i-jedi/State.cc          $dir_root/sorc/i-jedi/src/ijedi/State/.
+    cp $dir_root/sorc/_workaround_/i-jedi/State.h           $dir_root/sorc/i-jedi/src/ijedi/State/.
+    cp $dir_root/sorc/_workaround_/i-jedi/VaderCookbook.cc  $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
+    cp $dir_root/sorc/_workaround_/i-jedi/VaderCookbook.h   $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
+    cp $dir_root/sorc/_workaround_/i-jedi/Geometry.cc       $dir_root/sorc/i-jedi/src/ijedi/Geometry/.
+    cp $dir_root/sorc/_workaround_/i-jedi/Constants.cc      $dir_root/sorc/i-jedi/src/ijedi/Utilities/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
