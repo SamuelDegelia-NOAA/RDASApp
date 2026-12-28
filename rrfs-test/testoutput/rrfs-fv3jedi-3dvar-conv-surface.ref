@@ -8,188 +8,188 @@ CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 8.3218403465278129e+02, no
 CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 2.7158669322273454e+03, nobs = 2138, Jo/n = 1.2702838784973551e+00, err = 6.1700032260950657e+01
 CostJo   : Nonlinear Jo(adpsfc_winds_281) = 7.0931828779824764e+02, nobs = 1102, Jo/n = 6.4366450798389074e-01, err = 2.0512648346031259e+00
 CostJo   : Nonlinear Jo(adpsfc_winds_284) = 2.1149442690011475e+02, nobs = 418, Jo/n = 5.0596752846917403e-01, err = 2.3896622652508608e+00
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 2.3854417504058702e+03, nobs = 4040, Jo/n = 5.9045587881333417e-01, err = 1.8314772530192900e+00
-CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 1.7830812396547367e+03, nobs = 13310, Jo/n = 1.3396553265625369e-01, err = 4.2410466082776985e+09
-CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 2.0797364685449338e+03, nobs = 6366, Jo/n = 3.2669438714183691e-01, err = 4.8256146670592063e-03
-CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 5.5691298831829204e+02, nobs = 419, Jo/n = 1.3291479434804105e+00, err = 5.5487122439668077e+01
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 2.3854417504058702e+03, nobs = 4040, Jo/n = 5.9045587881333417e-01, err = 1.8314772530192895e+00
+CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 1.7830812396547365e+03, nobs = 13310, Jo/n = 1.3396553265625369e-01, err = 4.2410466082776985e+09
+CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 2.0797364685449338e+03, nobs = 6366, Jo/n = 3.2669438714183691e-01, err = 4.8256146670592054e-03
+CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 5.5691298831829192e+02, nobs = 419, Jo/n = 1.3291479434804103e+00, err = 5.5487122439668077e+01
 CostJo   : Nonlinear Jo(msonet_winds_288) = 1.8287496296852368e+02, nobs = 1118, Jo/n = 1.6357331213642548e-01, err = 3.1676466052786911e+00
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 6.5395848573837029e+01, nobs = 266, Jo/n = 2.4584905478886102e-01, err = 2.1239769762143664e+09
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0.0000000000000000e+00 --- No Observations
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 1.2685108665772566e+01, nobs = 28, Jo/n = 4.5303959520616305e-01, err = 3.2732683535398855e+09
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 1.8943662298929999e+02, nobs = 214, Jo/n = 8.8521786443598127e-01, err = 1.3512045073606808e-03
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0.0000000000000000e+00 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.3905233732282314e+00, nobs = 9, Jo/n = 3.7672481924758128e-01, err = 1.3243993443566202e-03
-CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1.9264792912831638e+03, nobs = 499, Jo/n = 3.8606799424512301e+00, err = 3.9861075090004100e+01
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.3905233732282318e+00, nobs = 9, Jo/n = 3.7672481924758133e-01, err = 1.3243993443566202e-03
+CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1.9264792912831640e+03, nobs = 499, Jo/n = 3.8606799424512306e+00, err = 3.9861075090004100e+01
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0.0000000000000000e+00 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 1.6870227090803803e+02, nobs = 710, Jo/n = 2.3760883226484231e-01, err = 2.7153796921267586e+00
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 1.6870227090803803e+02, nobs = 710, Jo/n = 2.3760883226484231e-01, err = 2.7153796921267581e+00
 CostJo   : Nonlinear Jo(sfcshp_winds_282) = 2.6250794874086438e+01, nobs = 18, Jo/n = 1.4583774930048021e+00, err = 1.1064412466726061e+00
-CostJo   : Nonlinear Jo(sfcshp_winds_284) = 6.2944781736933479e+01, nobs = 62, Jo/n = 1.0152384151118303e+00, err = 1.8032856838735580e+00
+CostJo   : Nonlinear Jo(sfcshp_winds_284) = 6.2944781736933471e+01, nobs = 62, Jo/n = 1.0152384151118301e+00, err = 1.8032856838735580e+00
 CostFunction: Nonlinear J = 2.3042172652433987e+04
-DRPCGMinimizer: reduction in residual norm = 8.3983085015947121e-04
+DRPCGMinimizer: reduction in residual norm = 8.4573363110651784e-04
 CostFunction::addIncrement: Analysis: 
 ----------------------------------------------------------------------------------------------------
 State print | number of fields = 30 | cube sphere face size: C420
-air_pressure_at_surface                      | Min:+6.6057340789083246e+04 Max:+1.0237749059896296e+05 RMS:+9.6267596177269763e+04
-air_pressure_thickness                       | Min:+1.4046253224638815e+02 Max:+3.3256554015266474e+03 RMS:+1.7748356389319586e+03
-air_temperature                              | Min:+1.9402045114179231e+02 Max:+3.1645951848796233e+02 RMS:+2.5844489950776847e+02
-air_temperature_at_2m                        | Min:+2.7126429406085788e+02 Max:+3.1680598455241545e+02 RMS:+2.9479624125273347e+02
+air_pressure_at_surface                      | Min:+6.6057340751821452e+04 Max:+1.0237749161800719e+05 RMS:+9.6267596357665447e+04
+air_pressure_thickness                       | Min:+1.4046253216715482e+02 Max:+3.3256554413384683e+03 RMS:+1.7748356426415946e+03
+air_temperature                              | Min:+1.9402045083668949e+02 Max:+3.1644446486049173e+02 RMS:+2.5844509010703058e+02
+air_temperature_at_2m                        | Min:+2.7126464838501465e+02 Max:+3.1679093092494486e+02 RMS:+2.9479651901070281e+02
 cloud_droplet_number_concentration           | Min:+0.0000000000000000e+00 Max:+1.5055759360000000e+09 RMS:+2.0745188331041779e+07
 cloud_ice_number_concentration               | Min:+0.0000000000000000e+00 Max:+5.0166070000000000e+06 RMS:+2.8482317076120715e+04
 cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+3.5491219023242593e-04 RMS:+2.6466693180263379e-06
 cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+1.4309773687273264e-03 RMS:+1.9256935244694531e-05
-eastward_wind                                | Min:-2.7020116986433763e+01 Max:+5.2732502274980980e+01 RMS:+1.3279357096775758e+01
-eastward_wind_at_surface_adjacent_layer      | Min:-1.2977413870338406e+01 Max:+1.2162767626777375e+01 RMS:+3.5634686041486865e+00
-geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223757e+03
-graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145319e-06
-northward_wind                               | Min:-4.0085871359356034e+01 Max:+3.8612436780543348e+01 RMS:+6.4256798938633972e+00
-northward_wind_at_surface_adjacent_layer     | Min:-1.3555739544535632e+01 Max:+1.1287583791394677e+01 RMS:+3.6763482377805023e+00
+eastward_wind                                | Min:-2.7020110502310800e+01 Max:+5.2732207078692888e+01 RMS:+1.3279331159174912e+01
+eastward_wind_at_surface_adjacent_layer      | Min:-1.2977380692517709e+01 Max:+1.2162781794227971e+01 RMS:+3.5634823215923839e+00
+geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223766e+03
+graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145323e-06
+northward_wind                               | Min:-4.0085865228604611e+01 Max:+3.8612267419203832e+01 RMS:+6.4256813443149330e+00
+northward_wind_at_surface_adjacent_layer     | Min:-1.3555682316358345e+01 Max:+1.1287649128043896e+01 RMS:+3.6763614946945933e+00
 ozone_mass_mixing_ratio                      | Min:+4.4753472039360531e-09 Max:+1.6040661648730747e-05 RMS:+4.4486309455750947e-06
-rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806409e+03
+rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806414e+03
 rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.7932932823896408e-03 RMS:+1.6047798774338737e-05
 ratio_of_wind_at_10m_to_wind_at_surface_adja | Min:+1.0004938840866089e+00 Max:+1.0948654413223267e+00 RMS:+1.0188698647586809e+00
 sheleg                                       | Min:+0.0000000000000000e+00 Max:+1.6966506958007812e+01 RMS:+2.0734254733790997e-01
 skin_temperature_at_surface                  | Min:+2.7119995117187500e+02 Max:+3.2296466064453125e+02 RMS:+2.9475363971841756e+02
 slmsk                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+00 RMS:+7.8767192390790086e-01
-smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741260e-01
+smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741271e-01
 snow_water                                   | Min:+0.0000000000000000e+00 Max:+5.0736027769744396e-03 RMS:+4.4287745731177579e-05
 stype                                        | Min:+0.0000000000000000e+00 Max:+1.6000000000000000e+01 RMS:+5.0688774416549585e+00
 tslb                                         | Min:+2.6350683593750000e+02 Max:+3.2296466064453125e+02 RMS:+2.9078003979359028e+02
 upward_air_velocity                          | Min:-9.9441605806350708e-01 Max:+2.9850695133209229e+00 RMS:+5.5847735613424890e-02
 vfrac                                        | Min:+0.0000000000000000e+00 Max:+9.9000000953674316e-01 RMS:+4.4064937959870992e-01
 vtype                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+01 RMS:+7.1648734770793263e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2790591704874848e-02 RMS:+5.6097326698126828e-03
-water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3144264959453830e-02 RMS:+1.1475664274733019e-02
+water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2792254252707304e-02 RMS:+5.6098146289077656e-03
+water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3151397725666070e-02 RMS:+1.1476239319326864e-02
 ----------------------------------------------------------------------------------------------------
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 557.8918312125279, nobs = 560, Jo/n = 0.9962354128795141, err = 0.7527999877929688
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 15.38469671947596, nobs = 218, Jo/n = 0.07057200330034845, err = 4740998230.350175
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 1059.773015216022, nobs = 2048, Jo/n = 0.5174672925859481, err = 1.129250049591064
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 163.4149797443224, nobs = 570, Jo/n = 0.2866929469198639, err = 0.002508106183910734
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 50.16410185389643, nobs = 215, Jo/n = 0.2333214039716113, err = 0.002582168883354586
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 618.9815516382209, nobs = 2059, Jo/n = 0.3006224145887426, err = 0.003755441913178962
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 377.6534701573258, nobs = 570, Jo/n = 0.6625499476444313, err = 79.12516224830826
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 996.3745697576959, nobs = 2138, Jo/n = 0.4660311364629073, err = 61.70003226095066
-CostJo   : Nonlinear Jo(adpsfc_winds_281) = 506.7493604683575, nobs = 1100, Jo/n = 0.4606812367894159, err = 2.051971008479105
-CostJo   : Nonlinear Jo(adpsfc_winds_284) = 158.5111428353797, nobs = 418, Jo/n = 0.3792132603717218, err = 2.389662265250861
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 1792.514273417765, nobs = 4038, Jo/n = 0.4439114099598229, err = 1.831580075501386
-CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 492.3264318244039, nobs = 13310, Jo/n = 0.03698921351047362, err = 4241046608.277699
-CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 1068.818308659055, nobs = 6366, Jo/n = 0.1678948018628739, err = 0.004825614667059206
-CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 199.163227129299, nobs = 419, Jo/n = 0.4753298976832912, err = 55.48712243966808
-CostJo   : Nonlinear Jo(msonet_winds_288) = 154.9885579282651, nobs = 1118, Jo/n = 0.1386301949268919, err = 3.167646605278691
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 48.66458866380351, nobs = 266, Jo/n = 0.1829495814428704, err = 2123976976.214366
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 557.6076925406883, nobs = 560, Jo/n = 0.9957280223940862, err = 0.7527999877929688
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 15.37801075131903, nobs = 218, Jo/n = 0.07054133372164695, err = 4740998230.350175
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 1059.377162893395, nobs = 2048, Jo/n = 0.5172740053190403, err = 1.129250049591064
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 163.5495823667299, nobs = 570, Jo/n = 0.286929091871456, err = 0.002508106183910734
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 50.2514026010051, nobs = 215, Jo/n = 0.2337274539581633, err = 0.002582168883354586
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 619.4617382735915, nobs = 2059, Jo/n = 0.300855628107621, err = 0.003755441913178962
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 377.6572016825211, nobs = 570, Jo/n = 0.6625564941798615, err = 79.12516224830826
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 996.3738708657808, nobs = 2138, Jo/n = 0.4660308095723951, err = 61.70003226095066
+CostJo   : Nonlinear Jo(adpsfc_winds_281) = 506.7502363791377, nobs = 1100, Jo/n = 0.4606820330719434, err = 2.051971008479105
+CostJo   : Nonlinear Jo(adpsfc_winds_284) = 158.5108318881673, nobs = 418, Jo/n = 0.3792125164788692, err = 2.389662265250861
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 1792.516923925072, nobs = 4038, Jo/n = 0.4439120663509341, err = 1.831580075501386
+CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 492.1061072345932, nobs = 13310, Jo/n = 0.03697266019794088, err = 4241046608.277699
+CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 1068.915178507293, nobs = 6366, Jo/n = 0.1679100186156602, err = 0.004825614667059205
+CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 199.159638663231, nobs = 419, Jo/n = 0.4753213333251337, err = 55.48712243966808
+CostJo   : Nonlinear Jo(msonet_winds_288) = 154.9888895405915, nobs = 1118, Jo/n = 0.1386304915389906, err = 3.167646605278691
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 48.64823780012237, nobs = 266, Jo/n = 0.1828881120305352, err = 2123976976.214366
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 4.978991189502933, nobs = 28, Jo/n = 0.177821113910819, err = 3273268353.539886
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 72.41484190978051, nobs = 214, Jo/n = 0.3383871117279463, err = 0.001351204507360681
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 4.979396728381236, nobs = 28, Jo/n = 0.177835597442187, err = 3273268353.539886
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 72.40541720993014, nobs = 214, Jo/n = 0.3383430710744399, err = 0.001351204507360681
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.730494793647191, nobs = 9, Jo/n = 0.4144994215163545, err = 0.00132439934435662
-CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1231.9833621496, nobs = 499, Jo/n = 2.468904533365932, err = 39.8610750900041
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.731837330949078, nobs = 9, Jo/n = 0.4146485923276753, err = 0.00132439934435662
+CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1231.976121075976, nobs = 499, Jo/n = 2.468890022196344, err = 39.8610750900041
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 142.5084878015332, nobs = 710, Jo/n = 0.2007161800021595, err = 2.715379692126759
-CostJo   : Nonlinear Jo(sfcshp_winds_282) = 18.45871920860733, nobs = 18, Jo/n = 1.025484400478185, err = 1.106441246672606
-CostJo   : Nonlinear Jo(sfcshp_winds_284) = 51.06700482692827, nobs = 62, Jo/n = 0.8236613681762625, err = 1.803285683873558
-CostFunction: Nonlinear J = 9786.516009105413
-DRPCGMinimizer: reduction in residual norm = 0.0009307699424549311
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 142.5090837476783, nobs = 710, Jo/n = 0.2007170193629272, err = 2.715379692126758
+CostJo   : Nonlinear Jo(sfcshp_winds_282) = 18.45919768258166, nobs = 18, Jo/n = 1.025510982365648, err = 1.106441246672606
+CostJo   : Nonlinear Jo(sfcshp_winds_284) = 51.0675396849003, nobs = 62, Jo/n = 0.8236699949177468, err = 1.803285683873558
+CostFunction: Nonlinear J = 9786.381299373632
+DRPCGMinimizer: reduction in residual norm = 0.0009438937879801327
 CostFunction::addIncrement: Analysis: 
 ----------------------------------------------------------------------------------------------------
 State print | number of fields = 30 | cube sphere face size: C420
-air_pressure_at_surface                      | Min:+6.6057743544686266e+04 Max:+1.0237762641878575e+05 RMS:+9.6267730548277774e+04
-air_pressure_thickness                       | Min:+1.4046338866417153e+02 Max:+3.3256607077089739e+03 RMS:+1.7748383671925831e+03
-air_temperature                              | Min:+1.9402045745698180e+02 Max:+3.1646814556039902e+02 RMS:+2.5844486943507150e+02
-air_temperature_at_2m                        | Min:+2.7126618403867411e+02 Max:+3.1681461162485215e+02 RMS:+2.9479619484349581e+02
+air_pressure_at_surface                      | Min:+6.6057743320280046e+04 Max:+1.0237762648433655e+05 RMS:+9.6267730599493065e+04
+air_pressure_thickness                       | Min:+1.4046338818699508e+02 Max:+3.3256607102698999e+03 RMS:+1.7748383682546048e+03
+air_temperature                              | Min:+1.9402045703417994e+02 Max:+3.1645305436673897e+02 RMS:+2.5844506143420887e+02
+air_temperature_at_2m                        | Min:+2.7126656406058106e+02 Max:+3.1679952043119209e+02 RMS:+2.9479647757288819e+02
 cloud_droplet_number_concentration           | Min:+0.0000000000000000e+00 Max:+1.5055759360000000e+09 RMS:+2.0745188331041779e+07
 cloud_ice_number_concentration               | Min:+0.0000000000000000e+00 Max:+5.0166070000000000e+06 RMS:+2.8482317076120715e+04
 cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+3.5491219023242593e-04 RMS:+2.6466693180263379e-06
 cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+1.4309773687273264e-03 RMS:+1.9256935244694531e-05
-eastward_wind                                | Min:-2.7020116402019614e+01 Max:+5.2732507662312699e+01 RMS:+1.3279611397442844e+01
-eastward_wind_at_surface_adjacent_layer      | Min:-1.3135121004438441e+01 Max:+1.2161233231297054e+01 RMS:+3.5650319440848004e+00
-geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223757e+03
-graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145319e-06
-northward_wind                               | Min:-4.0085798815704997e+01 Max:+3.8612440232857118e+01 RMS:+6.4256218002965886e+00
-northward_wind_at_surface_adjacent_layer     | Min:-1.3555675912163956e+01 Max:+1.0970214247861119e+01 RMS:+3.6771390886927962e+00
+eastward_wind                                | Min:-2.7020109965649709e+01 Max:+5.2732209646078537e+01 RMS:+1.3279585730530965e+01
+eastward_wind_at_surface_adjacent_layer      | Min:-1.3135096397829269e+01 Max:+1.2161267739351585e+01 RMS:+3.5650486199052116e+00
+geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223766e+03
+graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145323e-06
+northward_wind                               | Min:-4.0085789637647906e+01 Max:+3.8612270790264134e+01 RMS:+6.4256208199145313e+00
+northward_wind_at_surface_adjacent_layer     | Min:-1.3555657689936705e+01 Max:+1.0970244518057630e+01 RMS:+3.6771467635279578e+00
 ozone_mass_mixing_ratio                      | Min:+4.4753472039360531e-09 Max:+1.6040661648730747e-05 RMS:+4.4486309455750947e-06
-rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806409e+03
+rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806414e+03
 rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.7932932823896408e-03 RMS:+1.6047798774338737e-05
 ratio_of_wind_at_10m_to_wind_at_surface_adja | Min:+1.0004938840866089e+00 Max:+1.0948654413223267e+00 RMS:+1.0188698647586809e+00
 sheleg                                       | Min:+0.0000000000000000e+00 Max:+1.6966506958007812e+01 RMS:+2.0734254733790997e-01
 skin_temperature_at_surface                  | Min:+2.7119995117187500e+02 Max:+3.2296466064453125e+02 RMS:+2.9475363971841756e+02
 slmsk                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+00 RMS:+7.8767192390790086e-01
-smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741260e-01
+smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741271e-01
 snow_water                                   | Min:+0.0000000000000000e+00 Max:+5.0736027769744396e-03 RMS:+4.4287745731177579e-05
 stype                                        | Min:+0.0000000000000000e+00 Max:+1.6000000000000000e+01 RMS:+5.0688774416549585e+00
 tslb                                         | Min:+2.6350683593750000e+02 Max:+3.2296466064453125e+02 RMS:+2.9078003979359028e+02
 upward_air_velocity                          | Min:-9.9441605806350708e-01 Max:+2.9850695133209229e+00 RMS:+5.5847735613424890e-02
 vfrac                                        | Min:+0.0000000000000000e+00 Max:+9.9000000953674316e-01 RMS:+4.4064937959870992e-01
 vtype                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+01 RMS:+7.1648734770793263e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2790309669171119e-02 RMS:+5.6098204081588320e-03
-water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3144749576084613e-02 RMS:+1.1475912253466981e-02
+water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2791980148565601e-02 RMS:+5.6099077453604746e-03
+water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3152018972350169e-02 RMS:+1.1476506079679243e-02
 ----------------------------------------------------------------------------------------------------
 Writing Increment:
 ----------------------------------------------------------------------------------------------------
 Increment print | number of fields = 6 | cube sphere face size: C420
-air_pressure_at_surface                      | Min:-2.6127955711085815e+02 Max:+1.8393161719127966e+02 RMS:+5.9333486462161105e+01
-air_temperature                              | Min:-2.5667750232913704e+00 Max:+4.4037191560208271e+00 RMS:+5.3595697426402278e-01
-eastward_wind                                | Min:-3.4071372528317490e+00 Max:+2.2603935810878877e+00 RMS:+3.4474115400957589e-01
-northward_wind                               | Min:-3.3926015313058873e+00 Max:+2.3016198451619543e+00 RMS:+3.5631760213256314e-01
+air_pressure_at_surface                      | Min:-2.6127879304150702e+02 Max:+1.8392950541840401e+02 RMS:+5.9333401267146620e+01
+air_temperature                              | Min:-2.5748083313694679e+00 Max:+4.4028285886553249e+00 RMS:+5.3629700365085697e-01
+eastward_wind                                | Min:-3.4071508380936262e+00 Max:+2.2603864381745318e+00 RMS:+3.4474848083046056e-01
+northward_wind                               | Min:-3.3925932070741887e+00 Max:+2.3017064476260058e+00 RMS:+3.5631785333409399e-01
 ozone_mass_mixing_ratio                      | Min:+0.0000000000000000e+00 Max:+0.0000000000000000e+00 RMS:+0.0000000000000000e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:-4.0752972827193170e-03 Max:+3.7959642509923369e-03 RMS:+2.3986443989698961e-04
+water_vapor_mixing_ratio_wrt_moist_air       | Min:-4.0820726483069940e-03 Max:+3.8194032621684760e-03 RMS:+2.3983045545047200e-04
 ----------------------------------------------------------------------------------------------------
 Writing State:
 ----------------------------------------------------------------------------------------------------
 State print | number of fields = 30 | cube sphere face size: C420
-air_pressure_at_surface                      | Min:+6.6057743544686266e+04 Max:+1.0237762641878575e+05 RMS:+9.6267730548277774e+04
-air_pressure_thickness                       | Min:+1.4046338866417153e+02 Max:+3.3256607077089739e+03 RMS:+1.7748383671925831e+03
-air_temperature                              | Min:+1.9402045745698180e+02 Max:+3.1646814556039902e+02 RMS:+2.5844486943507150e+02
-air_temperature_at_2m                        | Min:+2.7126618403867411e+02 Max:+3.1681461162485215e+02 RMS:+2.9479619484349581e+02
+air_pressure_at_surface                      | Min:+6.6057743320280046e+04 Max:+1.0237762648433655e+05 RMS:+9.6267730599493065e+04
+air_pressure_thickness                       | Min:+1.4046338818699508e+02 Max:+3.3256607102698999e+03 RMS:+1.7748383682546048e+03
+air_temperature                              | Min:+1.9402045703417994e+02 Max:+3.1645305436673897e+02 RMS:+2.5844506143420887e+02
+air_temperature_at_2m                        | Min:+2.7126656406058106e+02 Max:+3.1679952043119209e+02 RMS:+2.9479647757288819e+02
 cloud_droplet_number_concentration           | Min:+0.0000000000000000e+00 Max:+1.5055759360000000e+09 RMS:+2.0745188331041779e+07
 cloud_ice_number_concentration               | Min:+0.0000000000000000e+00 Max:+5.0166070000000000e+06 RMS:+2.8482317076120715e+04
 cloud_liquid_ice                             | Min:+0.0000000000000000e+00 Max:+3.5491219023242593e-04 RMS:+2.6466693180263379e-06
 cloud_liquid_water                           | Min:+0.0000000000000000e+00 Max:+1.4309773687273264e-03 RMS:+1.9256935244694531e-05
-eastward_wind                                | Min:-2.7020116402019614e+01 Max:+5.2732507662312699e+01 RMS:+1.3279611397442844e+01
-eastward_wind_at_surface_adjacent_layer      | Min:-1.3135121004438441e+01 Max:+1.2161233231297054e+01 RMS:+3.5650319440848004e+00
-geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223757e+03
-graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145319e-06
-northward_wind                               | Min:-4.0085798815704997e+01 Max:+3.8612440232857118e+01 RMS:+6.4256218002965886e+00
-northward_wind_at_surface_adjacent_layer     | Min:-1.3555675912163956e+01 Max:+1.0970214247861119e+01 RMS:+3.6771390886927962e+00
+eastward_wind                                | Min:-2.7020109965649709e+01 Max:+5.2732209646078537e+01 RMS:+1.3279585730530965e+01
+eastward_wind_at_surface_adjacent_layer      | Min:-1.3135096397829269e+01 Max:+1.2161267739351585e+01 RMS:+3.5650486199052116e+00
+geopotential_at_surface                      | Min:+0.0000000000000000e+00 Max:+3.5301851562500000e+04 RMS:+7.8466628379223766e+03
+graupel                                      | Min:+0.0000000000000000e+00 Max:+6.5326219191774726e-04 RMS:+3.0288534886145323e-06
+northward_wind                               | Min:-4.0085789637647906e+01 Max:+3.8612270790264134e+01 RMS:+6.4256208199145313e+00
+northward_wind_at_surface_adjacent_layer     | Min:-1.3555657689936705e+01 Max:+1.0970244518057630e+01 RMS:+3.6771467635279578e+00
 ozone_mass_mixing_ratio                      | Min:+4.4753472039360531e-09 Max:+1.6040661648730747e-05 RMS:+4.4486309455750947e-06
-rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806409e+03
+rain_number_concentration                    | Min:+0.0000000000000000e+00 Max:+8.6749025000000000e+05 RMS:+2.1760084842806414e+03
 rain_water                                   | Min:+0.0000000000000000e+00 Max:+1.7932932823896408e-03 RMS:+1.6047798774338737e-05
 ratio_of_wind_at_10m_to_wind_at_surface_adja | Min:+1.0004938840866089e+00 Max:+1.0948654413223267e+00 RMS:+1.0188698647586809e+00
 sheleg                                       | Min:+0.0000000000000000e+00 Max:+1.6966506958007812e+01 RMS:+2.0734254733790997e-01
 skin_temperature_at_surface                  | Min:+2.7119995117187500e+02 Max:+3.2296466064453125e+02 RMS:+2.9475363971841756e+02
 slmsk                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+00 RMS:+7.8767192390790086e-01
-smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741260e-01
+smois                                        | Min:+1.4970073476433754e-02 Max:+1.0000000000000000e+00 RMS:+6.4129001953741271e-01
 snow_water                                   | Min:+0.0000000000000000e+00 Max:+5.0736027769744396e-03 RMS:+4.4287745731177579e-05
 stype                                        | Min:+0.0000000000000000e+00 Max:+1.6000000000000000e+01 RMS:+5.0688774416549585e+00
 tslb                                         | Min:+2.6350683593750000e+02 Max:+3.2296466064453125e+02 RMS:+2.9078003979359028e+02
 upward_air_velocity                          | Min:-9.9441605806350708e-01 Max:+2.9850695133209229e+00 RMS:+5.5847735613424890e-02
 vfrac                                        | Min:+0.0000000000000000e+00 Max:+9.9000000953674316e-01 RMS:+4.4064937959870992e-01
 vtype                                        | Min:+0.0000000000000000e+00 Max:+2.0000000000000000e+01 RMS:+7.1648734770793263e+00
-water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2790309669171119e-02 RMS:+5.6098204081588320e-03
-water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3144749576084613e-02 RMS:+1.1475912253466981e-02
+water_vapor_mixing_ratio_wrt_moist_air       | Min:+0.0000000000000000e+00 Max:+2.2791980148565601e-02 RMS:+5.6099077453604746e-03
+water_vapor_mixing_ratio_wrt_moist_air_at_2m | Min:+0.0000000000000000e+00 Max:+2.3152018972350169e-02 RMS:+1.1476506079679243e-02
 ----------------------------------------------------------------------------------------------------
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 557.9736040710729, nobs = 560, Jo/n = 0.9963814358412016, err = 0.7527999877929688
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 15.38672209666923, nobs = 218, Jo/n = 0.07058129402141848, err = 4740998230.350175
-CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 1059.802610712713, nobs = 2048, Jo/n = 0.5174817435120667, err = 1.129250049591064
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 163.4591111254454, nobs = 570, Jo/n = 0.2867703703955182, err = 0.002508106183910734
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 50.18374259380017, nobs = 215, Jo/n = 0.2334127562502333, err = 0.002582168883354586
-CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 619.0052904076779, nobs = 2059, Jo/n = 0.3006339438599698, err = 0.003755441913178962
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 379.6569088158548, nobs = 570, Jo/n = 0.6660647523085171, err = 79.12516224830826
-CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 996.1262706791917, nobs = 2138, Jo/n = 0.4659150003176762, err = 61.70003226095066
-CostJo   : Nonlinear Jo(adpsfc_winds_281) = 507.5730807735684, nobs = 1100, Jo/n = 0.4614300734305168, err = 2.051971008479105
-CostJo   : Nonlinear Jo(adpsfc_winds_284) = 158.8543154778441, nobs = 418, Jo/n = 0.3800342475546509, err = 2.389662265250861
-CostJo   : Nonlinear Jo(adpsfc_winds_287) = 1790.225832591869, nobs = 4038, Jo/n = 0.4433446836532612, err = 1.831580075501386
-CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 492.3746037415316, nobs = 13310, Jo/n = 0.0369928327379062, err = 4241046608.277699
-CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 1068.687977603571, nobs = 6366, Jo/n = 0.1678743288726941, err = 0.004825614667059206
-CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 198.6799846024933, nobs = 419, Jo/n = 0.4741765742302942, err = 55.48712243966808
-CostJo   : Nonlinear Jo(msonet_winds_288) = 154.8112272940507, nobs = 1118, Jo/n = 0.1384715807639094, err = 3.167646605278691
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 48.65601052792994, nobs = 266, Jo/n = 0.1829173328117667, err = 2123976976.214366
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_181) = 557.6826604500868, nobs = 560, Jo/n = 0.9958618936608693, err = 0.7527999877929688
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_183) = 15.37996786225342, nobs = 218, Jo/n = 0.07055031129474047, err = 4740998230.350175
+CostJo   : Nonlinear Jo(adpsfc_airTemperatureAt2M_187) = 1059.41258156904, nobs = 2048, Jo/n = 0.5172912995942577, err = 1.129250049591064
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_181) = 163.596351851206, nobs = 570, Jo/n = 0.287011143598607, err = 0.002508106183910734
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_183) = 50.27152775544884, nobs = 215, Jo/n = 0.233821059327669, err = 0.002582168883354586
+CostJo   : Nonlinear Jo(adpsfc_specificHumidityAt2M_187) = 619.4910504096695, nobs = 2059, Jo/n = 0.3008698642106214, err = 0.003755441913178962
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_181) = 379.6596452354937, nobs = 570, Jo/n = 0.6660695530447257, err = 79.12516224830826
+CostJo   : Nonlinear Jo(adpsfc_stationPressure_187) = 996.1242268990543, nobs = 2138, Jo/n = 0.4659140443868355, err = 61.70003226095066
+CostJo   : Nonlinear Jo(adpsfc_winds_281) = 507.5735833232978, nobs = 1100, Jo/n = 0.4614305302939071, err = 2.051971008479105
+CostJo   : Nonlinear Jo(adpsfc_winds_284) = 158.8537304662512, nobs = 418, Jo/n = 0.3800328480053856, err = 2.389662265250861
+CostJo   : Nonlinear Jo(adpsfc_winds_287) = 1790.228373791036, nobs = 4038, Jo/n = 0.4433453129745012, err = 1.831580075501386
+CostJo   : Nonlinear Jo(msonet_airTemperatureAt2M_188) = 492.1523540691849, nobs = 13310, Jo/n = 0.03697613479107325, err = 4241046608.277699
+CostJo   : Nonlinear Jo(msonet_specificHumidityAt2M_188) = 1068.777911982991, nobs = 6366, Jo/n = 0.1678884561707494, err = 0.004825614667059205
+CostJo   : Nonlinear Jo(msonet_stationPressure_188) = 198.6784975527943, nobs = 419, Jo/n = 0.4741730251856666, err = 55.48712243966808
+CostJo   : Nonlinear Jo(msonet_winds_288) = 154.8114812363548, nobs = 1118, Jo/n = 0.1384718079037163, err = 3.167646605278691
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_180) = 48.63874165588004, nobs = 266, Jo/n = 0.1828524122401505, err = 2123976976.214366
 CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 4.979739986016044, nobs = 28, Jo/n = 0.1778478566434301, err = 3273268353.539886
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 72.39753174866559, nobs = 214, Jo/n = 0.3383062231246056, err = 0.001351204507360681
+CostJo   : Nonlinear Jo(sfcshp_airTemperatureAt2M_183) = 4.980134397343045, nobs = 28, Jo/n = 0.1778619427622516, err = 3273268353.539886
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_180) = 72.38652308691182, nobs = 214, Jo/n = 0.3382547807799618, err = 0.001351204507360681
 CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.731469934176662, nobs = 9, Jo/n = 0.4146077704640736, err = 0.00132439934435662
-CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1232.640922941437, nobs = 499, Jo/n = 2.470222290463802, err = 39.8610750900041
+CostJo   : Nonlinear Jo(sfcshp_specificHumidityAt2M_183) = 3.732839471157594, nobs = 9, Jo/n = 0.4147599412397326, err = 0.00132439934435662
+CostJo   : Nonlinear Jo(sfcshp_stationPressure_180) = 1232.642455536528, nobs = 499, Jo/n = 2.47022536179665, err = 39.8610750900041
 CostJo   : Nonlinear Jo(sfcshp_stationPressure_182) = 0 --- No Observations
-CostJo   : Nonlinear Jo(sfcshp_winds_280) = 142.7533942519947, nobs = 710, Jo/n = 0.2010611186647812, err = 2.715379692126759
-CostJo   : Nonlinear Jo(sfcshp_winds_282) = 18.45028080379063, nobs = 18, Jo/n = 1.02501560021059, err = 1.106441246672606
-CostJo   : Nonlinear Jo(sfcshp_winds_284) = 50.40649510912883, nobs = 62, Jo/n = 0.8130079856311101, err = 1.803285683873558
-CostFunction: Nonlinear J = 9786.817127890492
+CostJo   : Nonlinear Jo(sfcshp_winds_280) = 142.7537158744541, nobs = 710, Jo/n = 0.2010615716541607, err = 2.715379692126758
+CostJo   : Nonlinear Jo(sfcshp_winds_282) = 18.45032653568222, nobs = 18, Jo/n = 1.025018140871234, err = 1.106441246672606
+CostJo   : Nonlinear Jo(sfcshp_winds_284) = 50.40666259419834, nobs = 62, Jo/n = 0.813010687003199, err = 1.803285683873558
+CostFunction: Nonlinear J = 9786.685343606317
