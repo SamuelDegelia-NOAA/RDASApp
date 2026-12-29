@@ -269,12 +269,13 @@ if [[ $BUILD_RRFS_TEST == 'YES' ]]; then
 #    rrfs_mpasjedi_2024052700_getkf.yaml
     rrfs_mpasjedi_2024052700_3dvar.yaml
 
-    # Observation ctests (fv3jedi & 3dvar only)
+    # Observation ctests (3dvar only)
     rrfs_fv3jedi_2024052700_3dvar_conv_surface.yaml
     rrfs_fv3jedi_2024052700_3dvar_conv_upperair.yaml
     rrfs_fv3jedi_2024052700_3dvar_remote.yaml
     rrfs_fv3jedi_2024052700_3dvar_rw.yaml
     rrfs_fv3jedi_2024052700_3dvar_satrad.yaml
+    rrfs_ijedi_2024052700_3dvar_satrad.yaml
 
     # Observation ctests (fv3jedi & 3denvar only)
     rrfs_fv3jedi_2024052700_3denvar_refl.yaml
@@ -357,6 +358,16 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Workaround for the virtual temperature constant in the Control2Analysis variable change (fv3-jedi PR1601)
   cp ../sorc/_workaround_/fv3-jedi/temperature_variables_mod.f90 ../sorc/fv3-jedi/src/fv3jedi/VariableChange/Utils/.
 
+  # Workaround for the carbon dioxide recipe (vader, no PR yet)
+  cp ../sorc/_workaround_/vader/CMakeLists.txt               ../sorc/vader/src/.
+  cp ../sorc/_workaround_/vader/MoleFractionOfCarbonDioxide* ../sorc/vader/src/vader/recipes/.
+
+  # Workaround for glacial points in the leaf area index, soil and vegetation recipes (vader, no PR yet)
+  cp ../sorc/_workaround_/vader/LeafAreaIndex*               ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
+  cp ../sorc/_workaround_/vader/SoilTemperature*             ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
+  cp ../sorc/_workaround_/vader/VegetationAreaFraction*      ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
+  cp ../sorc/_workaround_/vader/VolumeFractionOfCondensed*   ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
+
 fi
 
 # Build RDAS-specific tools (e.g. rdas_ua2u.x)
@@ -396,6 +407,9 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
     cp $dir_root/sorc/_workaround_/i-jedi/VaderCookbook.h   $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
     cp $dir_root/sorc/_workaround_/i-jedi/Geometry.cc       $dir_root/sorc/i-jedi/src/ijedi/Geometry/.
     cp $dir_root/sorc/_workaround_/i-jedi/Constants.cc      $dir_root/sorc/i-jedi/src/ijedi/Utilities/.
+
+    # Workaround for setting the date that the leaf area index recipe reads (i-jedi, no PR yet)
+    cp $dir_root/sorc/_workaround_/i-jedi/VariableChange.cc $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else

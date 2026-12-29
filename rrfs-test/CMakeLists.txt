@@ -29,6 +29,7 @@ add_to_dictionary(rrfs_fv3jedi_tests "rrfs_fv3jedi_2024052700_3dvar_conv_all_com
 # Dictionary value is the ijedi.x app name (e.g. "var", "letkf")
 set(rrfs_ijedi_tests)
 add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_3dvar"          "var")
+add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_3dvar_satrad"   "var")
 add_to_dictionary(rrfs_ijedi_tests "rrfs_ijedi_2024052700_getkf"          "letkf")
 
 # MPAS-JEDI tests

@@ -19,6 +19,8 @@
           - AirPressureToKappa_A
           average_surface_temperature_within_field_of_view:
           - AverageSurfaceTemperatureWithinFieldOfView_A
+          eastward_wind_at_10m:
+          - EastwardWindAt10m_A
           effective_radius_of_cloud_ice_particle:
           - EffectiveRadiusOfCloudIceParticle_B
           effective_radius_of_cloud_liquid_water_particle:
@@ -46,8 +48,8 @@
           - LandTypeIndexIgbp_A
           land_type_index_NPOESS:
           - LandTypeIndexNpoess_A
-          #leaf_area_index:
-          #- LeafAreaIndex_A
+          leaf_area_index:
+          - LeafAreaIndex_A
           ln_air_pressure:
           - LnAirPressure_A
           ln_air_pressure_at_interface:
@@ -56,8 +58,12 @@
           - MassContentOfCloudIceInAtmosphereLayer_B
           mass_content_of_cloud_liquid_water_in_atmosphere_layer:
           - MassContentOfCloudLiquidWaterInAtmosphereLayer_B
+          mole_fraction_of_carbon_dioxide_in_air:
+          - MoleFractionOfCarbonDioxideInAir_A
           mole_fraction_of_ozone_in_air:
           - MoleFractionOfOzoneInAir_A
+          northward_wind_at_10m:
+          - NorthwardWindAt10m_A
           skin_temperature_at_surface_where_ice:
           - SkinTemperatureAtSurfaceWhereIce_A
           skin_temperature_at_surface_where_land:
@@ -90,8 +96,8 @@
           - WaterVaporMixingRatioWrtDryAir_C
           wind_speed_at_10m:
           - WindSpeedAt10m_B
-          #wind_to_direction_at_10m:
-          #- WindToDirectionAt10m_A
+          wind_to_direction_at_10m:
+          - WindToDirectionAt10m_A
         hydrometeor effective radii method: gsi
         mask over: land
         input variables: {{state_variables}}
