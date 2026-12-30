@@ -410,6 +410,10 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
 
     # Workaround for setting the date that the leaf area index recipe reads (i-jedi, no PR yet)
     cp $dir_root/sorc/_workaround_/i-jedi/VariableChange.cc $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
+
+    # Workaround for passing vader the constants that the cloud effective radius recipes read (i-jedi, no PR yet)
+    cp $dir_root/sorc/_workaround_/i-jedi/ModelData.cc      $dir_root/sorc/i-jedi/src/ijedi/ModelData/.
+    cp $dir_root/sorc/_workaround_/i-jedi/ModelData.h       $dir_root/sorc/i-jedi/src/ijedi/ModelData/.
   fi
   CMAKE_OPTS+=" -DBUILD_IJEDI=ON"
 else
