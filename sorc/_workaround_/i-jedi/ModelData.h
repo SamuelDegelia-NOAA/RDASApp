@@ -32,7 +32,6 @@ class ModelData : public mist::ModelData {
   mist::VaderCookbook vaderCookbook() const override;
   mist::VaderRecipeParameters vaderRecipeParameters() const override;
   mist::VaderConstants vaderConstants() const override;
-  // Adds the constants of the cloud effective radius recipes, which VaderConstants does not cover
   eckit::LocalConfiguration modelData() const override;
 
  private:

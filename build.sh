@@ -358,11 +358,7 @@ if [[ $BUILD_WORKAROUND == 'YES' ]]; then
   # Workaround for the virtual temperature constant in the Control2Analysis variable change (fv3-jedi PR1601)
   cp ../sorc/_workaround_/fv3-jedi/temperature_variables_mod.f90 ../sorc/fv3-jedi/src/fv3jedi/VariableChange/Utils/.
 
-  # Workaround for the carbon dioxide recipe (vader, no PR yet)
-  cp ../sorc/_workaround_/vader/CMakeLists.txt               ../sorc/vader/src/.
-  cp ../sorc/_workaround_/vader/MoleFractionOfCarbonDioxide* ../sorc/vader/src/vader/recipes/.
-
-  # Workaround for glacial points in the leaf area index, soil and vegetation recipes (vader, no PR yet)
+  # Workaround for glacial points in the leaf area index, soil and vegetation recipes (vader PR #484)
   cp ../sorc/_workaround_/vader/LeafAreaIndex*               ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
   cp ../sorc/_workaround_/vader/SoilTemperature*             ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
   cp ../sorc/_workaround_/vader/VegetationAreaFraction*      ../sorc/vader/src/vader/betaNames_CRTMRecipes/GSI_Specific/.
@@ -408,10 +404,10 @@ if [[ "$BUILD_IJEDI" == "YES" ]]; then
     cp $dir_root/sorc/_workaround_/i-jedi/Geometry.cc       $dir_root/sorc/i-jedi/src/ijedi/Geometry/.
     cp $dir_root/sorc/_workaround_/i-jedi/Constants.cc      $dir_root/sorc/i-jedi/src/ijedi/Utilities/.
 
-    # Workaround for setting the date that the leaf area index recipe reads (i-jedi, no PR yet)
+    # Workaround for the constants, valid time and CO2 needed for radiances (i-jedi, no PR yet)
+    cp $dir_root/sorc/_workaround_/i-jedi/CMakeLists.txt    $dir_root/sorc/i-jedi/src/ijedi/.
+    cp $dir_root/sorc/_workaround_/i-jedi/ConstantFields.*  $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
     cp $dir_root/sorc/_workaround_/i-jedi/VariableChange.cc $dir_root/sorc/i-jedi/src/ijedi/VariableChange/.
-
-    # Workaround for passing vader the constants that the cloud effective radius recipes read (i-jedi, no PR yet)
     cp $dir_root/sorc/_workaround_/i-jedi/ModelData.cc      $dir_root/sorc/i-jedi/src/ijedi/ModelData/.
     cp $dir_root/sorc/_workaround_/i-jedi/ModelData.h       $dir_root/sorc/i-jedi/src/ijedi/ModelData/.
   fi

@@ -58,9 +58,14 @@ mist::VaderConstants ModelData::vaderConstants() const {
 }
 
 eckit::LocalConfiguration ModelData::modelData() const {
+  // Add the rest of i-jedi's constants, since recipes also read some that VaderConstants does not
+  // cover. The values from VaderConstants are kept.
   eckit::LocalConfiguration result = mist::ModelData::modelData();
-  result.set("rdry", getConstant("rdry"));
-  result.set("tice", getConstant("tice"));
+  for (const auto & name : getAllConstantsNames()) {
+    if (!result.has(name)) {
+      result.set(name, getConstant(name));
+    }
+  }
   return result;
 }
 
